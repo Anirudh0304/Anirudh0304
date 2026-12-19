@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 355" role="img" aria-labelledby="title description">
+<title id="title">Selected projects</title>
+<desc id="description">Eight projects grouped by their focus on analytics or product systems.</desc>
+<rect x="1" y="1" width="738" height="353" rx="18" fill="#101925" stroke="#405c78"/>
+<g font-family="system-ui, sans-serif" fill="#f3f7fa">
+<text x="28" y="46" font-size="25" font-weight="700">Selected projects</text>
+<rect x="28" y="68" width="332" height="259" rx="11" fill="#172638" stroke="#405c78"/>
+<text x="48" y="106" font-size="20" font-weight="700">Analytics</text>
+<path d="M53 142V280" fill="none" stroke="#405c78" stroke-width="2"/>
+<circle cx="53" cy="142" r="5" fill="#83c5ff"/>
+<text x="71" y="148" font-size="16" fill="#b4c7dc">Market Sentiment vs. Trader Behavior</text>
+<circle cx="53" cy="188" r="5" fill="#83c5ff"/>
+<text x="71" y="194" font-size="16" fill="#b4c7dc">QuantPEGY</text>
+<circle cx="53" cy="234" r="5" fill="#83c5ff"/>
+<text x="71" y="240" font-size="16" fill="#b4c7dc">Uber Data Analysis</text>
+<circle cx="53" cy="280" r="5" fill="#83c5ff"/>
+<text x="71" y="286" font-size="16" fill="#b4c7dc">TrendSage Lite</text>
+<rect x="380" y="68" width="332" height="259" rx="11" fill="#172638" stroke="#405c78"/>
+<text x="400" y="106" font-size="20" font-weight="700">Product systems</text>
+<path d="M405 142V280" fill="none" stroke="#405c78" stroke-width="2"/>
+<circle cx="405" cy="142" r="5" fill="#83c5ff"/>
+<text x="423" y="148" font-size="16" fill="#b4c7dc">XAI Governance and Audit</text>
+<circle cx="405" cy="188" r="5" fill="#83c5ff"/>
+<text x="423" y="194" font-size="16" fill="#b4c7dc">SQL Data Warehouse</text>
+<circle cx="405" cy="234" r="5" fill="#83c5ff"/>
+<text x="423" y="240" font-size="16" fill="#b4c7dc">HR Analytics</text>
+<circle cx="405" cy="280" r="5" fill="#83c5ff"/>
+<text x="423" y="286" font-size="16" fill="#b4c7dc">Task Manager</text>
+</g>
+</svg>
