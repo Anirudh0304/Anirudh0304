@@ -11,8 +11,8 @@
 ## 🗺️ Project Map
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-map-light.svg" />
-  <img src="assets/project-map-dark.svg" width="100%" alt="A GitSkins map of eight selected projects, with repository links below." />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anirudh0304/Anirudh0304/main/assets/project-map-light.svg" />
+  <img src="https://raw.githubusercontent.com/Anirudh0304/Anirudh0304/main/assets/project-map-dark.svg" width="100%" alt="A GitSkins map of eight selected projects, with repository links below." />
 </picture>
 
 ### Product work to start with
