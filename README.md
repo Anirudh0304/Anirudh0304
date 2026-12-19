@@ -20,42 +20,23 @@
   <img src="https://www.gitskins.com/api/section/map-legend?username=anirudh0304&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Programming languages shown on the project map" />
 </picture>
 
-### Up close
+### Product work to start with
 
-<a href="https://github.com/Anirudh0304/Assignment---Xelron"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=0&amp;r=Assignment---Xelron&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=0&amp;r=Assignment---Xelron&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="Xelron assignment" />
-</picture></a> <a href="https://github.com/Anirudh0304/hr-ai-agent"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=1&amp;r=hr-ai-agent&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=1&amp;r=hr-ai-agent&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="HR AI Agent" />
-</picture></a>
+- **AI agent evaluations at Revspot** · I test whether an agent chooses the right campaign action even when its reply sounds convincing. [Try the simulated decision](https://kondurianirudh.vercel.app/work/agent-evals#walkthrough)
+- **Conversion Discrepancy Triage** · I built a prototype that withholds the comparison when either report is missing a day. [See the decision and try the demo](https://kondurianirudh.vercel.app/work/conversion-discrepancy-triage)
+- **Negative Keyword Preflight** · I built a check for searches a proposed negative keyword would newly block before launch. [See the decision and try the demo](https://kondurianirudh.vercel.app/work/negative-keyword-preflight)
+- **Tender Amendment Review** · I built a tool that compares UK tender notices and shows which sample bid approvals to revisit after a change. [Try the live demo](https://kondurianirudh.vercel.app/demos/tender-amendment-review/index.html)
 
-<a href="https://github.com/Anirudh0304/XAI-Governance-and-Audit"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=2&amp;r=XAI-Governance-and-Audit&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=2&amp;r=XAI-Governance-and-Audit&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="XAI Governance and Audit" />
-</picture></a> <a href="https://github.com/Anirudh0304/Market-Sentiment-vs-Trader-Behavior-"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=3&amp;r=Market-Sentiment-vs-Trader-Behavior-&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=3&amp;r=Market-Sentiment-vs-Trader-Behavior-&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="Market Sentiment vs. Trader Behavior" />
-</picture></a>
+### Public projects
 
-<details>
-<summary>Browse all public projects</summary>
+Most recently updated in code first. Each card opens its repository.
 
-- [Portfolio Website](https://github.com/Anirudh0304/my-portfolio-website)
-- [Xelron Assignment](https://github.com/Anirudh0304/Assignment---Xelron)
-- [HR AI Agent](https://github.com/Anirudh0304/hr-ai-agent)
-- [XAI Governance and Audit](https://github.com/Anirudh0304/XAI-Governance-and-Audit)
-- [Market Sentiment vs. Trader Behavior](https://github.com/Anirudh0304/Market-Sentiment-vs-Trader-Behavior-)
-- [QuantPEGY](https://github.com/Anirudh0304/QuantPEGY)
-- [Uber Data Analysis](https://github.com/Anirudh0304/Uber-Data-Analysis)
-- [SQL Data Warehouse](https://github.com/Anirudh0304/sql-data-warehouse-project)
-- [HR Analytics](https://github.com/Anirudh0304/HR-Analytics)
-- [Task Manager](https://github.com/Anirudh0304/Task-Manager)
-- [TrendSage Lite](https://github.com/Anirudh0304/TrendSage-Lite)
-
-</details>
-
-**Live prototypes** · [Negative Keyword Preflight](https://kondurianirudh.vercel.app/work/negative-keyword-preflight) · [Conversion Discrepancy Triage](https://kondurianirudh.vercel.app/work/conversion-discrepancy-triage) · [Tender Amendment Review](https://kondurianirudh.vercel.app/demos/tender-amendment-review/index.html)
+<a href="https://github.com/Anirudh0304/my-portfolio-website"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=0&amp;r=my-portfolio-website&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=0&amp;r=my-portfolio-website&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="Portfolio Website" /></picture></a> <a href="https://github.com/Anirudh0304/Assignment---Xelron"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=1&amp;r=Assignment---Xelron&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=1&amp;r=Assignment---Xelron&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="Xelron Assignment" /></picture></a>
+<a href="https://github.com/Anirudh0304/hr-ai-agent"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=2&amp;r=hr-ai-agent&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=2&amp;r=hr-ai-agent&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="HR AI Agent" /></picture></a> <a href="https://github.com/Anirudh0304/XAI-Governance-and-Audit"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=3&amp;r=XAI-Governance-and-Audit&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=3&amp;r=XAI-Governance-and-Audit&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="XAI Governance and Audit" /></picture></a>
+<a href="https://github.com/Anirudh0304/Market-Sentiment-vs-Trader-Behavior-"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=4&amp;r=Market-Sentiment-vs-Trader-Behavior-&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=4&amp;r=Market-Sentiment-vs-Trader-Behavior-&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="Market Sentiment vs. Trader Behavior" /></picture></a> <a href="https://github.com/Anirudh0304/QuantPEGY"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=5&amp;r=QuantPEGY&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=5&amp;r=QuantPEGY&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="QuantPEGY" /></picture></a>
+<a href="https://github.com/Anirudh0304/Uber-Data-Analysis"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=6&amp;r=Uber-Data-Analysis&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=6&amp;r=Uber-Data-Analysis&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="Uber Data Analysis" /></picture></a> <a href="https://github.com/Anirudh0304/sql-data-warehouse-project"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=7&amp;r=sql-data-warehouse-project&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=7&amp;r=sql-data-warehouse-project&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="SQL Data Warehouse" /></picture></a>
+<a href="https://github.com/Anirudh0304/HR-Analytics"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=8&amp;r=HR-Analytics&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=8&amp;r=HR-Analytics&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="HR Analytics" /></picture></a> <a href="https://github.com/Anirudh0304/Task-Manager"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=9&amp;r=Task-Manager&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=9&amp;r=Task-Manager&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="Task Manager" /></picture></a>
+<a href="https://github.com/Anirudh0304/TrendSage-Lite"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=10&amp;r=TrendSage-Lite&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=anirudh0304&amp;i=10&amp;r=TrendSage-Lite&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="TrendSage Lite" /></picture></a>
 
 <sub>Project map drawn from public repositories by <a href="https://www.gitskins.com/readme-generator">GitSkins</a>.</sub>
 
