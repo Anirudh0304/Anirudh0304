@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 300" role="img" aria-label="oauth-assignment">
+<style>
+:root{--panel:#151b23;--border:#262c36;--ink:#f0f6fc;--muted:#9198a1}
+@media(prefers-color-scheme:light){:root{--panel:#f6f8fa;--border:#d0d7de;--ink:#1f2328;--muted:#59636e}}
+text{font-family:system-ui,sans-serif;fill:var(--ink)} .meta{fill:var(--muted)}
+</style>
+<rect x=".5" y=".5" width="429" height="299" rx="12" fill="var(--panel)" stroke="var(--border)"/>
+<circle cx="215" cy="112" r="57" fill="#3178c6" opacity=".14"/>
+<circle cx="215" cy="112" r="39" fill="none" stroke="#3178c6" stroke-width="2"/>
+<text x="215" y="119" text-anchor="middle" font-size="16" font-weight="700">TypeScript</text>
+<path d="M0 230H430" stroke="var(--border)"/>
+<rect x="10" y="255" width="21" height="21" rx="4.6" fill="#3178c6"/>
+<text x="36" y="271" font-size="16" font-weight="700">oauth-assignment</text>
+<text x="410" y="271" font-size="13" text-anchor="end" class="meta">&#9733; 0</text>
+</svg>
